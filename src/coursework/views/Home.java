@@ -22,7 +22,6 @@ public class Home extends JFrame {
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         setSize(700, 700);
         setLocationRelativeTo(null);
-        setVisible(true);
 
 
         JPanel panel = new JPanel();
@@ -116,6 +115,9 @@ public class Home extends JFrame {
 
 // Set the background color of the panel
         setBackground(new Color(145, 134, 134));
+
+        // Show the window only after everything has been added, otherwise it can appear blank
+        setVisible(true);
 
     }
 }
